@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>The Bantaeng Digital Map</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background: linear-gradient(135deg,#dff6ff,#b8e8fc,#ffe5ec);
+      min-height:100vh;
+      overflow-x:hidden;
+      padding:40px 20px;
+    }
+
+    h1{
+      text-align:center;
+      font-size:45px;
+      color:#11468f;
+      margin-bottom:10px;
+    }
+
+    .sub{
+      text-align:center;
+      color:#444;
+      margin-bottom:50px;
+      font-size:18px;
+    }
+
+    .container{
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      gap:35px;
+      flex-wrap:wrap;
+    }
+
+    .card{
+      width:320px;
+      background:white;
+      border-radius:25px;
+      overflow:hidden;
+      box-shadow:0 10px 25px rgba(0,0,0,0.15);
+      transition:0.4s;
+      position:relative;
+    }
+
+    .card:hover{
+      transform:translateY(-10px) scale(1.03);
+    }
+
+    .image-box{
+      height:220px;
+      overflow:hidden;
+      position:relative;
+    }
+
+    .image-box img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      filter:brightness(70%);
+      transition:0.5s;
+    }
+
+    .card:hover .image-box img{
+      filter:brightness(100%);
+      transform:scale(1.1);
+    }
+
+    .location{
+      position:absolute;
+      bottom:15px;
+      left:20px;
+      color:white;
+      font-size:28px;
+      font-weight:bold;
+      text-shadow:2px 2px 5px black;
+    }
+
+    .content{
+      padding:25px;
+    }
+
+    .content p{
+      color:#444;
+      line-height:1.7;
+      font-size:15px;
+    }
+
+    .hidden-info{
+      margin-top:15px;
+      background:#eaf6ff;
+      padding:15px;
+      border-radius:15px;
+      display:none;
+      animation:fade 0.5s ease;
+    }
+
+    .card:hover .hidden-info{
+      display:block;
+    }
+
+    @keyframes fade{
+      from{
+        opacity:0;
+        transform:translateY(15px);
+      }
+      to{
+        opacity:1;
+        transform:translateY(0);
+      }
+    }
+
+    .emoji{
+      position:absolute;
+      font-size:40px;
+      animation:float 4s infinite ease-in-out;
+      opacity:0.4;
+    }
+
+    .e1{
+      top:20px;
+      left:30px;
+    }
+
+    .e2{
+      bottom:40px;
+      right:40px;
+    }
+
+    @keyframes float{
+      0%{
+        transform:translateY(0px);
+      }
+      50%{
+        transform:translateY(-15px);
+      }
+      100%{
+        transform:translateY(0px);
+      }
+    }
+
+    footer{
+      text-align:center;
+      margin-top:60px;
+      color:#333;
+      font-weight:bold;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="emoji e1">🌴</div>
+  <div class="emoji e2">📍</div>
+
+  <h1>The Bantaeng Digital Map</h1>
+  <p class="sub">
+    Jelajahi tempat wisata menarik di Bantaeng hanya dengan menyentuh nama lokasinya ✨
+  </p>
+
+  <div class="container">
+
+    <!-- SERUNI -->
+    <div class="card">
+
+      <div class="image-box">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Pantai Seruni">
+        <div class="location">Seruni</div>
+      </div>
+
+      <div class="content">
+        <p>
+          Pantai Seruni adalah ikon wisata terkenal di Bantaeng dengan pemandangan laut yang indah.
+        </p>
+
+        <div class="hidden-info">
+          🌊 Tempat favorit melihat sunset.<br><br>
+          📸 Banyak spot foto estetik.<br><br>
+          🍹 Cocok untuk bersantai bersama teman dan keluarga.
+        </div>
+      </div>
+
+    </div>
+
+    <!-- EREMERASA -->
+    <div class="card">
+
+      <div class="image-box">
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb" alt="Eremerasa">
+        <div class="location">Eremerasa</div>
+      </div>
+
+      <div class="content">
+        <p>
+          Eremerasa terkenal dengan suasana pegunungan yang sejuk dan pemandangan alam hijau.
+        </p>
+
+        <div class="hidden-info">
+          🌿 Udara sangat dingin dan segar.<br><br>
+          🏕 Cocok untuk healing dan camping.<br><br>
+          📍 Banyak kebun dan panorama indah.
+        </div>
+      </div>
+
+    </div>
+
+    <!-- LOKA -->
+    <div class="card">
+
+      <div class="image-box">
+        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e" alt="Loka">
+        <div class="location">Loka</div>
+      </div>
+
+      <div class="content">
+        <p>
